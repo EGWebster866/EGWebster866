@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm EGWebster866 💻
 
-<!--
-**EGWebster866/EGWebster866** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ship small, ship often. Frontend engineer.
 
-Here are some ideas to get you started:
+> Hello world! Building with Python and TypeScript · Platform engineer · C & Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Python, Go & Rust`
+- `C++ & Python`
+- `Java`
+- `C`
+- `Python & Django`
+- 🔭 Currently building a Rust rewrite of something
+- 🌱 Learning Russian and Hungarian
+- 📚 Learning C# and Dart
+- 🧪 Exploring CSS
+- 🔨 Building a tiny web service
+- Speaks Ukrainian & Russian
+
+_Feel free to reach out if something here resonates._
